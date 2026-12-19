@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UZAMO.DEV — Frontend Engineering & Playwright QA Automation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <!-- Subtle Background Watermark -->
+  <div class="bg-watermark" aria-hidden="true">U</div>
+
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLogo" aria-label="UZAMO.DEV Home">
+        <svg class="brand-icon" width="32" height="32" viewBox="0 0 64 64" fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M14 10V36C14 45.9411 22.0589 54 32 54C41.9411 54 50 45.9411 50 36V10H41V36C41 40.9706 36.9706 45 32 45C27.0294 45 23 40.9706 23 36V10H14Z"
+            fill="#38BDF8" />
+          <path d="M26 30.5L32.5 37L52 16.5L46.5 11.5L32.5 26.5L31 25L26 30.5Z" fill="#10B981" />
+        </svg>
+        <span class="brand-text">UZAMO<span class="accent-blue">.DEV</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="#qa-lab">QA Lab</a>
+        <a href="#contact">Contact</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">UZAMOTH ABDQUADRI · LAGOS, NG</p>
+        <h1 class="hero-title">Frontend Engineering &amp;<br />Playwright QA Automation</h1>
+        <p class="hero-sub">
+          I build fast, responsive web interfaces and end-to-end test automation
+          with clean documentation, reliable releases, and zero guesswork.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View Case Studies</a>
+          <a href="#qa-lab" class="btn btn-secondary">Inspect Test Suite</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 // FEATURED WORK -->
+    <section id="work" class="section">
+      <div class="container">
+        <p class="section-eyebrow">01 // FEATURED WORK</p>
+        <h2 class="section-title">Case Studies &amp; Automated Test Suites</h2>
+        <p class="section-sub">
+          Selected QA audits, automated Playwright test suites, and responsive web interfaces built to ship cleanly.
+        </p>
+
+        <div class="grid-3">
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">CASE STUDY // 5 BUGS LOGGED</span>
+              <span class="badge badge-blue">QA AUDIT</span>
+            </div>
+            <h3 class="card-title">Hospital Medical App QA Audit</h3>
+            <p class="card-desc">
+              Manual functional and UI/UX alignment testing across patient flows, documenting 5 reproducible defects
+              with clear severity, steps to reproduce, and visual evidence.
+            </p>
+            <p class="card-meta">Manual QA · Bug Reporting · UI/UX Testing</p>
+            <a href="#qa-lab" class="card-link">View Bug Report →</a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">IN PROGRESS // LIVE BUILD</span>
+              <span class="badge badge-green">ACTIVE</span>
+            </div>
+            <h3 class="card-title">uzamo.dev Portfolio &amp; Playwright Suite</h3>
+            <p class="card-desc">
+              End-to-end engineering build from Figma design tokens and Jira requirements to responsive frontend code,
+              Playwright automated tests, and GitHub CI/CD.
+            </p>
+            <p class="card-meta">HTML/CSS · JavaScript · Playwright · Jira &amp; Zephyr</p>
+            <a href="https://github.com/AAbdquadri01/ecommerce-qa-playwright" target="_blank" rel="noopener noreferrer"
+              class="card-link">
+              Inspect Pipeline →
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">VERIFIED // CLIENT DELIVERY</span>
+              <span class="badge badge-green">SHIPPED</span>
+            </div>
+            <h3 class="card-title">Responsive Business Web Interfaces</h3>
+            <p class="card-desc">
+              Clean, mobile-first web layouts designed in Adobe XD and Figma and built with semantic HTML, CSS,
+              JavaScript, and Bootstrap for fast load times.
+            </p>
+            <p class="card-meta">HTML/CSS · JavaScript · Bootstrap · Figma</p>
+            <a href="#contact" class="card-link">View Design Specs →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 // QA LAB -->
+    <section id="qa-lab" class="section">
+      <div class="container">
+        <p class="section-eyebrow">02 // QA LAB</p>
+        <h2 class="section-title">Test Cases, Bug Reports & Automation Workflow</h2>
+        <p class="section-sub">
+          Selected QA audits, automated Playwright test suites, and responsive web interfaces built to ship cleanly.
+        </p>
+
+        <div class="grid-2">
+          <!-- Left Card: Playwright Test Suite -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">AUTOMATION // PLAYWRIGHT</span>
+              <span class="badge badge-green">LIVE PLAYWRIGHT TEST SUITE</span>
+            </div>
+
+            <p class="qa-run-meta">
+              Test Run ID: <strong>#QA-PLAY-042</strong> · Runtime: <strong>1.48s</strong>
+            </p>
+            <p class="qa-summary-line">
+              Total Cases: <strong>14</strong> | Passed: <strong>14</strong> | Failed: <strong>0</strong>
+            </p>
+
+            <ul class="test-list">
+              <li>
+                <span class="status-pass">✓ PASS</span>
+                <span class="test-name">TC-01: Header Navigation Links Verified</span>
+              </li>
+              <li>
+                <span class="status-pass">✓ PASS</span>
+                <span class="test-name">TC-02: Responsive Viewport (Web & Mobile)</span>
+              </li>
+              <li>
+                <span class="status-pass">✓ PASS</span>
+                <span class="test-name">TC-03: CTA Button Interaction & Modal Routing</span>
+              </li>
+            </ul>
+
+            <div class="qa-actions">
+              <button type="button" class="btn btn-primary" id="runSuiteBtn">
+                Run Automated Test Suite
+              </button>
+            </div>
+          </article>
+
+          <!-- Right Card: Jira/Zephyr Defect Reports -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">DEFECT TRACKING // JIRA & ZEPHYR</span>
+              <span class="badge badge-blue">RECENT DEFECT REPORTS</span>
+            </div>
+
+            <p class="qa-run-meta">Defect Logging & Status Tracking</p>
+            <p class="qa-summary-line">
+              Total Resolved: <strong>5</strong> | Open: <strong>0</strong>
+            </p>
+
+            <ul class="defect-list">
+              <li>
+                <span class="defect-title">Bug #05: Critical Checkout/Refund Flow Crash</span>
+                <span class="status-resolved">RESOLVED</span>
+              </li>
+              <li>
+                <span class="defect-title">Bug #04: High Responsive Mobile Menu Overlap</span>
+                <span class="status-resolved">RESOLVED</span>
+              </li>
+              <li>
+                <span class="defect-title">Bug #03: Medium Missing Form Error Validation</span>
+                <span class="status-resolved">RESOLVED</span>
+              </li>
+            </ul>
+
+            <a href="https://github.com/AAbdquadri01/ecommerce-qa-playwright" class="card-link">View Full Bug Report &
+              Triage Log →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 03 // CONTACT & NEXT STEPS -->
+    <section id="contact" class="section">
+      <div class="container">
+        <p class="section-eyebrow">03 // CONTACT &amp; NEXT STEPS</p>
+        <h2 class="section-title">Get in Touch &amp; Upcoming Modules</h2>
+        <p class="section-sub">
+          Open to QA engineering, quality control, and frontend roles—plus room for upcoming interactive tools.
+        </p>
+
+        <div class="grid-2">
+          <!-- Left Card: Direct & Inquiry -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">DIRECT &amp; INQUIRY</span>
+              <span class="badge badge-green">AVAILABLE FOR ROLES</span>
+            </div>
+            <h3 class="card-title">Fuel the Next Test Suite &amp; Build → Contact &amp; Inquiry</h3>
+            <p class="card-desc">
+              Available for QA engineering, quality control, and frontend roles or project work.
+            </p>
+            <div class="card-actions-row">
+              <button type="button" class="btn btn-primary btn-sm" id="openInquiryBtn">Send a Message</button>
+              <a href="mailto:hello@uzamo.dev" class="card-link">hello@uzamo.dev</a>
+            </div>
+            <p class="card-meta">Channels: Email · LinkedIn · GitHub</p>
+          </article>
+
+          <!-- Right Card: Interactive QA Sandbox / Future Feature -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">PLANNED INTEGRATION</span>
+              <span class="badge badge-blue">WORKSHOP MODULE // COMING SOON</span>
+            </div>
+            <h3 class="card-title">Interactive QA Sandbox / Future Feature</h3>
+            <p class="card-desc">
+              Dedicated slot reserved for upcoming live test-runner integrations or client collaboration tools.
+            </p>
+            <div class="sandbox-preview">
+              <span class="sandbox-dot" aria-hidden="true"></span>
+              <span>Planned Module: Live Test-Runner &amp; Zephyr/Playwright Preview</span>
+            </div>
+            <button type="button" class="card-link card-link-btn" id="previewSandboxBtn">
+              Preview Upcoming Sandbox →
+            </button>
+          </article>
+        </div>
+
+        <!-- Expandable Desktop Inquiry Drawer / Panel -->
+        <div class="inquiry-drawer" id="inquiryDrawer" hidden>
+          <div class="inquiry-header">
+            <div>
+              <p class="card-kicker">DIRECT MESSAGE // PROJECT &amp; ROLE INQUIRY</p>
+              <h3 class="card-title">Send a Quick Message</h3>
+            </div>
+            <button type="button" class="modal-close" id="closeInquiryBtn" aria-label="Close inquiry form">✕</button>
+          </div>
+
+         <form action="https://formspree.io/f/mzegayrg" method="POST" class="contact-form">
+  <label for="topic">Topic / Role Type</label>
+  <select id="topic" name="topic">
+    <option value="Website Upgrade + QA Audit">Website Upgrade + QA Audit</option>
+    <option value="QA Engineering Role">QA Engineering Role</option>
+    <option value="Frontend Role">Frontend Role</option>
+  </select>
+
+  <label for="email">Your Email</label>
+  <input id="email" type="email" name="email" required placeholder="you@company.com">
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" required></textarea>
+
+  <button type="submit" class="btn btn-primary">Send Message</button>
+</form>
+
+            </div>
+
+            <label class="form-field">
+              <span>Topic / Role Type</span>
+              <select name="topic">
+                <option value="QA / Playwright Role">QA / Playwright Engineering Role</option>
+                <option value="Frontend Web Build">Frontend Web Design &amp; Build</option>
+                <option value="Site Upgrade & QA">Website Upgrade + QA Audit</option>
+                <option value="Collaboration">General Collaboration</option>
+              </select>
+            </label>
+
+            <label class="form-field">
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Share role details, project scope, or timeline..."
+                required></textarea>
+            </label>
+
+            <div class="inquiry-actions">
+              <button type="submit" class="btn btn-primary btn-sm">Prepare Message</button>
+              <span class="form-status" id="inquiryStatus" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 // SUPPORT & COLLABORATION -->
+    <section id="support" class="section">
+      <div class="container">
+        <p class="section-eyebrow">04 // SUPPORT &amp; COLLABORATION</p>
+        <h2 class="section-title">Support My Work &amp; Future Modules</h2>
+        <p class="section-sub">
+          Support ongoing open-source QA testing, test suites, and exploratory frontend projects.
+        </p>
+
+        <div class="grid-2">
+          <!-- Left Card: Supporter Tier -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">BUY ME A COFFEE</span>
+              <span class="badge badge-green">SUPPORTER TIER</span>
+            </div>
+            <h3 class="card-title">Fuel the Next Test Suite &amp; Build</h3>
+            <p class="card-desc">
+              Enjoyed the QA matrix, design specs, or Playwright suite? Support ongoing testing &amp; builds.
+            </p>
+            <div class="card-actions-row">
+              <button type="button" class="btn btn-primary btn-sm" id="supportCoffeeBtn">Buy Me a Coffee</button>
+              <a href="#contact" class="card-link">Leave a Quick Note →</a>
+            </div>
+            <p class="card-meta">Supports: OPay · BTC Wallet</p>
+          </article>
+
+          <!-- Right Card: Mentors & Open-Source Contributors -->
+          <article class="card">
+            <div class="card-top">
+              <span class="card-kicker">COMMUNITY COLLABORATION</span>
+              <span class="badge badge-blue">MENTORS &amp; CREDITS</span>
+            </div>
+            <h3 class="card-title">Mentors &amp; Open-Source Contributors</h3>
+            <p class="card-desc">
+              A sincere thank-you to the mentors, teachers, and peers who guided my path into tech. Respect to those who
+              paved the way.
+            </p>
+            <a href="#work" class="card-link">View Contributor Notes →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <a href="#top" class="brand">
+          <span class="brand-text">UZAMO<span class="accent-blue">.DEV</span></span>
+        </a>
+        <p class="footer-note">Built to ship. Tested before launch. · © <span id="footerYear">2026</span> Uzamoth
+          Abdquadri</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/AAbdquadri01" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/uzamoth-abdquadri-a2a87a265/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="Uzamothabdquadri@gmail.com">Email</a>
+        <a href="#support">Support</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
