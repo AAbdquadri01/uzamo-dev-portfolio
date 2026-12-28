@@ -1,0 +1,12 @@
+{
+  "en": {
+    "nav.work": "Work",
+    "nav.stack": "Stack",
+    "toast.copied": "Copied to clipboard!"
+  },
+  "ar": {
+    "nav.work": "الأعمال",
+    "nav.stack": "التقنيات",
+    "toast.copied": "تم النسخ إلى الحافظة!"
+  }
+}

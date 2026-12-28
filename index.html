@@ -4,367 +4,537 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UZAMO.DEV — Frontend Engineering & Playwright QA Automation</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="index.css" />
+  <title>Uzamoth — Frontend Developer &amp; QA Automation Engineer</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-  <!-- Subtle Background Watermark -->
-  <div class="bg-watermark" aria-hidden="true">U</div>
+  <!-- Ambient background radial glows -->
+  <div class="glow-cyan" aria-hidden="true"></div>
+  <div class="glow-emerald" aria-hidden="true"></div>
 
-  <!-- Top Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#top" class="brand" id="brandLogo" aria-label="UZAMO.DEV Home">
-        <svg class="brand-icon" width="32" height="32" viewBox="0 0 64 64" fill="none"
-          xmlns="http://www.w3.org/2000/svg">
-          <path
-            d="M14 10V36C14 45.9411 22.0589 54 32 54C41.9411 54 50 45.9411 50 36V10H41V36C41 40.9706 36.9706 45 32 45C27.0294 45 23 40.9706 23 36V10H14Z"
-            fill="#38BDF8" />
-          <path d="M26 30.5L32.5 37L52 16.5L46.5 11.5L32.5 26.5L31 25L26 30.5Z" fill="#10B981" />
-        </svg>
-        <span class="brand-text">UZAMO<span class="accent-blue">.DEV</span></span>
-      </a>
+  <div class="page-wrapper">
+    <!-- 1. STICKY FROSTED-GLASS HEADER -->
+    <header class="site-header">
+      <nav class="glass nav-bar">
+        <a href="#" class="brand">
+          <svg class="brand-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 3L28 9.5V22.5L16 29L4 22.5V9.5L16 3Z" fill="rgba(56,189,248,0.14)" stroke="currentColor"
+              stroke-width="2" stroke-linejoin="round" />
+            <path d="M10.5 16.5L14 20L21.5 12" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <span class="brand-text">UZAMOTH</span>
+        </a>
 
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#work">Work</a>
-        <a href="#qa-lab">QA Lab</a>
-        <a href="#contact">Contact</a>
-        <a href="#support">Support</a>
+        <div class="nav-links">
+          <a href="#work" data-i18n="nav.work">Work</a>
+          <a href="#stack" data-i18n="nav.stack">Stack</a>
+          <a href="#support" class="nav-audit" data-i18n="nav.support">Support</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+          <select id="lang-switcher" class="lang-select" aria-label="Language">
+            <option value="en">EN · English</option>
+            <option value="de">DE · Deutsch</option>
+            <option value="hi">HI · हिन्दी</option>
+            <option value="zh">ZH · 中文</option>
+            <option value="es">ES · Español</option>
+            <option value="fr">FR · Français</option>
+            <option value="pt">PT · Português</option>
+            <option value="ja">JA · 日本語</option>
+            <option value="ko">KO · 한국어</option>
+            <option value="ar">AR · العربية</option>
+            <option value="yo">YO · Yorùbá</option>
+          </select>
+          <a href="https://github.com/AAbdquadri01" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub Profile" class="icon-link">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" class="menu-btn" aria-label="Toggle Menu">
+          <svg id="menu-open-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-close-icon" class="hidden" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
       </nav>
-    </div>
-  </header>
 
-  <main id="top">
-    <!-- Hero Section -->
+      <!-- Mobile Drawer -->
+      <div id="mobile-drawer" class="glass mobile-drawer hidden">
+        <a href="#work" class="mobile-nav-link" data-i18n="nav.work">Work</a>
+        <a href="#stack" class="mobile-nav-link" data-i18n="nav.stack">Stack</a>
+        <a href="#support" class="mobile-nav-link audit-text" data-i18n="nav.support">Support</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+        <select id="lang-switcher-mobile" class="lang-select lang-select-mobile" aria-label="Language">
+          <option value="en">EN · English</option>
+          <option value="de">DE · Deutsch</option>
+          <option value="hi">HI · हिन्दी</option>
+          <option value="zh">ZH · 中文</option>
+          <option value="es">ES · Español</option>
+          <option value="fr">FR · Français</option>
+          <option value="pt">PT · Português</option>
+          <option value="ja">JA · 日本語</option>
+          <option value="ko">KO · 한국어</option>
+          <option value="ar">AR · العربية</option>
+          <option value="yo">YO · Yorùbá</option>
+        </select>
+        <a href="https://github.com/AAbdquadri01" target="_blank" rel="noopener noreferrer"
+          class="mobile-nav-link">GitHub Profile ↗</a>
+      </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
     <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">UZAMOTH ABDQUADRI · LAGOS, NG</p>
-        <h1 class="hero-title">Frontend Engineering &amp;<br />Playwright QA Automation</h1>
-        <p class="hero-sub">
-          I build fast, responsive web interfaces and end-to-end test automation
-          with clean documentation, reliable releases, and zero guesswork.
-        </p>
-        <div class="hero-actions">
-          <a href="#work" class="btn btn-primary">View Case Studies</a>
-          <a href="#qa-lab" class="btn btn-secondary">Inspect Test Suite</a>
+      <div class="glass hero-pill">
+        <span class="pulse-dot"></span>
+        <span data-i18n="hero.pill">FRONTEND ENGINEERING &amp; QA AUTOMATION</span>
+      </div>
+
+      <h1 class="hero-title" data-i18n="hero.title">I Build Web Apps<br class="desktop-br" /> That Don't Break.</h1>
+
+      <p class="hero-subtitle" data-i18n="hero.subtitle">
+        Frontend Developer &amp; QA Automation Engineer shipping responsive HTML/CSS/JS interfaces backed by automated
+        Playwright tests and CI checks.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary" data-i18n="hero.cta_work">View Projects</a>
+        <a href="#contact" class="btn btn-outline-emerald" data-i18n="hero.cta_hire">Hire Me</a>
+      </div>
+    </section>
+
+    <!-- 3. CORE TOOLKIT GRID (#stack) -->
+    <section id="stack" class="section">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" data-i18n="stack.title">Core Toolkit &amp; Stack</h2>
+          <p class="section-desc" data-i18n="stack.desc">Modern frontend craft paired with version control, API
+            verification, and automated E2E QA.</p>
+        </div>
+        <span class="mono-tag">Modular • Always Growing</span>
+      </div>
+
+      <div class="stack-grid">
+        <div class="glass glass-hover stack-card">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M5.5 3L7.4 24.4L16 27L24.6 24.4L26.5 3H5.5Z" fill="#E34F26" />
+            <path d="M16 5V25.1L22.9 23.1L24.5 5H16Z" fill="#EF652A" />
+            <path
+              d="M16 11.5H11.5L11.2 8.2H16V5H7.7L8.6 14.7H16V11.5ZM16 20.1L12.4 19.1L12.2 16.5H9L9.4 21.5L16 23.3V20.1Z"
+              fill="#EBEBEB" />
+            <path d="M16 11.5V14.7H20.1L19.7 19.1L16 20.1V23.3L22.6 21.5L23.5 11.5H16ZM16 5V8.2H24.1L24.3 5H16Z"
+              fill="#FFFFFF" />
+          </svg>
+          <h3>HTML5</h3>
+          <p>Semantic Layout</p>
+        </div>
+
+        <div class="glass glass-hover stack-card">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M5.5 3L7.4 24.4L16 27L24.6 24.4L26.5 3H5.5Z" fill="#1572B6" />
+            <path d="M16 5V25.1L22.9 23.1L24.5 5H16Z" fill="#33A9DC" />
+            <path
+              d="M16 11.5H11.1L10.8 8.2H16V5H7.4L8.3 14.7H16V11.5ZM16 20.1L12.4 19.1L12.2 16.5H9L9.4 21.5L16 23.3V20.1Z"
+              fill="#EBEBEB" />
+            <path d="M16 11.5V14.7H20.1L19.7 19.1L16 20.1V23.3L22.6 21.5L23.5 11.5H16ZM16 5V8.2H24.1L24.3 5H16Z"
+              fill="#FFFFFF" />
+          </svg>
+          <h3>CSS3</h3>
+          <p>Modern Layouts</p>
+        </div>
+
+        <div class="glass glass-hover stack-card">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="4" fill="#F7DF1E" />
+            <path
+              d="M18.6 22.8C19.3 24 20.2 24.9 21.8 24.9C23.1 24.9 24 24.2 24 23.2C24 22.1 23.1 21.7 21.6 21L20.8 20.6C18.5 19.6 17 18.4 17 15.8C17 13.4 18.8 11.6 21.6 11.6C23.6 11.6 25 12.3 26 14.1L23.6 15.6C23.1 14.6 22.5 14.2 21.6 14.2C20.7 14.2 20.1 14.8 20.1 15.6C20.1 16.6 20.7 17 22.1 17.6L22.9 18C25.6 19.1 27.1 20.3 27.1 23C27.1 25.9 24.8 27.5 21.8 27.5C18.8 27.5 16.9 26.1 16 24.2L18.6 22.8ZM8.9 23C9.4 23.9 9.9 24.6 11 24.6C12.1 24.6 12.8 24.2 12.8 22.5V11.8H16V22.6C16 25.9 14.1 27.5 11.2 27.5C8.6 27.5 7.1 26.1 6.3 24.5L8.9 23Z"
+              fill="#1E293B" />
+          </svg>
+          <h3>JavaScript</h3>
+          <p>ES6+ Logic</p>
+        </div>
+
+        <div class="glass glass-hover stack-card">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M12.5 6C7.5 6 4 8.5 4 13.5C4 20.5 8.5 25 13 25C15.8 25 18 22.8 18 19.5V10.5C18 7.5 15.5 6 12.5 6Z"
+              fill="#E2574C" />
+            <path
+              d="M19.5 6C24.5 6 28 8.5 28 13.5C28 20.5 23.5 25 19 25C16.2 25 14 22.8 14 19.5V10.5C14 7.5 16.5 6 19.5 6Z"
+              fill="#2EAD33" />
+            <circle cx="10.2" cy="13.5" r="1.6" fill="#0B1120" />
+            <circle cx="21.8" cy="13.5" r="1.6" fill="#0B1120" />
+            <path d="M18.2 19C19.6 20.3 21.8 20.3 23.2 19" stroke="#0B1120" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <h3>Playwright</h3>
+          <p>E2E Testing</p>
+        </div>
+
+        <div class="glass glass-hover stack-card">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path
+              d="M27.3 14.6L17.4 4.7C16.6 3.9 15.4 3.9 14.6 4.7L12.5 6.8L15.1 9.4C15.7 9.2 16.4 9.3 16.9 9.8C17.4 10.3 17.5 11 17.3 11.6L19.8 14.1C20.4 13.9 21.1 14 21.6 14.5C22.4 15.3 22.4 16.6 21.6 17.4C20.8 18.2 19.5 18.2 18.7 17.4C18.2 16.9 18 16.1 18.3 15.5L16 13.2V19.6C16.2 19.7 16.4 19.8 16.6 20C17.4 20.8 17.4 22.1 16.6 22.9C15.8 23.7 14.5 23.7 13.7 22.9C12.9 22.1 12.9 20.8 13.7 20C13.9 19.8 14.1 19.7 14.3 19.6V13.1C14.1 13 13.9 12.9 13.7 12.7C13.1 12.1 13 11.3 13.3 10.6L10.7 8L4.7 14C3.9 14.8 3.9 16 4.7 16.8L14.6 26.7C15.4 27.5 16.6 27.5 17.4 26.7L27.3 16.8C28.1 16 28.1 14.8 27.3 14.6Z"
+              fill="#F05032" />
+          </svg>
+          <h3>Git</h3>
+          <p>Version Control</p>
+        </div>
+
+        <div class="glass glass-hover stack-card">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="#F1F5F9" aria-hidden="true">
+            <path fill-rule="evenodd"
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+              clip-rule="evenodd" />
+          </svg>
+          <h3>GitHub Actions</h3>
+          <p>CI/CD Pipelines</p>
+        </div>
+
+        <div class="glass glass-hover stack-card">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M12 28C14.2 28 16 26.2 16 24V20H12C9.8 20 8 21.8 8 24C8 26.2 9.8 28 12 28Z" fill="#0ACF83" />
+            <path d="M8 16C8 13.8 9.8 12 12 12H16V20H12C9.8 20 8 18.2 8 16Z" fill="#A259FF" />
+            <path d="M8 8C8 5.8 9.8 4 12 4H16V12H12C9.8 12 8 10.2 8 8Z" fill="#F24E1E" />
+            <path d="M16 4H20C22.2 4 24 5.8 24 8C24 10.2 22.2 12 20 12H16V4Z" fill="#FF7262" />
+            <path d="M24 16C24 18.2 22.2 20 20 20C17.8 20 16 18.2 16 16C16 13.8 17.8 12 20 12C22.2 12 24 13.8 24 16Z"
+              fill="#1ABCFE" />
+          </svg>
+          <h3>Figma</h3>
+          <p>UI/UX Specs</p>
+        </div>
+
+        <div class="glass glass-hover stack-card">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="4" y="4" width="24" height="24" rx="6" fill="#2684FF" />
+            <path d="M16 8.5L22.5 15L16 23.5L9.5 15L16 8.5Z" fill="#FFFFFF" />
+            <circle cx="16" cy="15.5" r="2.8" fill="#10B981" />
+          </svg>
+          <h3>Jira &amp; Zephyr</h3>
+          <p>Test Management</p>
         </div>
       </div>
     </section>
 
-    <!-- 01 // FEATURED WORK -->
+    <!-- 4. MODULAR CASE STUDY CARDS & PROOF OF WORK (#work) -->
     <section id="work" class="section">
-      <div class="container">
-        <p class="section-eyebrow">01 // FEATURED WORK</p>
-        <h2 class="section-title">Case Studies &amp; Automated Test Suites</h2>
-        <p class="section-sub">
-          Selected QA audits, automated Playwright test suites, and responsive web interfaces built to ship cleanly.
-        </p>
-
-        <div class="grid-3">
-          <!-- Card 1 -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">CASE STUDY // 5 BUGS LOGGED</span>
-              <span class="badge badge-blue">QA AUDIT</span>
-            </div>
-            <h3 class="card-title">Hospital Medical App QA Audit</h3>
-            <p class="card-desc">
-              Manual functional and UI/UX alignment testing across patient flows, documenting 5 reproducible defects
-              with clear severity, steps to reproduce, and visual evidence.
-            </p>
-            <p class="card-meta">Manual QA · Bug Reporting · UI/UX Testing</p>
-            <a href="#qa-lab" class="card-link">View Bug Report →</a>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">IN PROGRESS // LIVE BUILD</span>
-              <span class="badge badge-green">ACTIVE</span>
-            </div>
-            <h3 class="card-title">uzamo.dev Portfolio &amp; Playwright Suite</h3>
-            <p class="card-desc">
-              End-to-end engineering build from Figma design tokens and Jira requirements to responsive frontend code,
-              Playwright automated tests, and GitHub CI/CD.
-            </p>
-            <p class="card-meta">HTML/CSS · JavaScript · Playwright · Jira &amp; Zephyr</p>
-            <a href="https://github.com/AAbdquadri01/ecommerce-qa-playwright" target="_blank" rel="noopener noreferrer"
-              class="card-link">
-              Inspect Pipeline →
-            </a>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">VERIFIED // CLIENT DELIVERY</span>
-              <span class="badge badge-green">SHIPPED</span>
-            </div>
-            <h3 class="card-title">Responsive Business Web Interfaces</h3>
-            <p class="card-desc">
-              Clean, mobile-first web layouts designed in Adobe XD and Figma and built with semantic HTML, CSS,
-              JavaScript, and Bootstrap for fast load times.
-            </p>
-            <p class="card-meta">HTML/CSS · JavaScript · Bootstrap · Figma</p>
-            <a href="#contact" class="card-link">View Design Specs →</a>
-          </article>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" data-i18n="work.title">Verified Case Studies &amp; QA Proof</h2>
+          <p class="section-desc" data-i18n="work.desc">Real Jira/Zephyr artifacts and passing Playwright suites. Click
+            any screenshot to zoom.</p>
         </div>
+        <button id="open-add-project-btn" type="button" class="glass btn-add" data-i18n="work.add_btn">
+          + Add New Project (Demo)
+        </button>
       </div>
-    </section>
 
-    <!-- 02 // QA LAB -->
-    <section id="qa-lab" class="section">
-      <div class="container">
-        <p class="section-eyebrow">02 // QA LAB</p>
-        <h2 class="section-title">Test Cases, Bug Reports & Automation Workflow</h2>
-        <p class="section-sub">
-          Selected QA audits, automated Playwright test suites, and responsive web interfaces built to ship cleanly.
-        </p>
+      <div id="projects-grid" class="projects-grid">
+        <!-- Proof Card 1 -->
+        <article class="project-card glass glass-hover">
+          <button type="button" class="proof-thumb" data-zoom-src="./images/Jir-test-cases (1).png"
+            data-zoom-title="1. Manual & Security Test Cases (Jira / Zephyr)"
+            aria-label="Zoom Jira and Zephyr test cases screenshot">
+            <img src="./images/Jir-test-cases (1).png" alt="Jira and Zephyr approved manual and security test cases" />
+            <span>Click to zoom proof</span>
+          </button>
 
-        <div class="grid-2">
-          <!-- Left Card: Playwright Test Suite -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">AUTOMATION // PLAYWRIGHT</span>
-              <span class="badge badge-green">LIVE PLAYWRIGHT TEST SUITE</span>
+          <div class="project-info">
+            <h3>1. Manual &amp; Security Test Cases (Zephyr)</h3>
+            <div class="status-badge">✓ Approved Suites: E-Commerce &amp; Security</div>
+            <div class="tag-row">
+              <span>Jira</span>
+              <span>Zephyr</span>
+              <span>Security QA</span>
+              <span>Black-Box</span>
             </div>
-
-            <p class="qa-run-meta">
-              Test Run ID: <strong>#QA-PLAY-042</strong> · Runtime: <strong>1.48s</strong>
-            </p>
-            <p class="qa-summary-line">
-              Total Cases: <strong>14</strong> | Passed: <strong>14</strong> | Failed: <strong>0</strong>
-            </p>
-
-            <ul class="test-list">
-              <li>
-                <span class="status-pass">✓ PASS</span>
-                <span class="test-name">TC-01: Header Navigation Links Verified</span>
-              </li>
-              <li>
-                <span class="status-pass">✓ PASS</span>
-                <span class="test-name">TC-02: Responsive Viewport (Web & Mobile)</span>
-              </li>
-              <li>
-                <span class="status-pass">✓ PASS</span>
-                <span class="test-name">TC-03: CTA Button Interaction & Modal Routing</span>
-              </li>
-            </ul>
-
-            <div class="qa-actions">
-              <button type="button" class="btn btn-primary" id="runSuiteBtn">
-                Run Automated Test Suite
-              </button>
-            </div>
-          </article>
-
-          <!-- Right Card: Jira/Zephyr Defect Reports -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">DEFECT TRACKING // JIRA & ZEPHYR</span>
-              <span class="badge badge-blue">RECENT DEFECT REPORTS</span>
-            </div>
-
-            <p class="qa-run-meta">Defect Logging & Status Tracking</p>
-            <p class="qa-summary-line">
-              Total Resolved: <strong>5</strong> | Open: <strong>0</strong>
-            </p>
-
-            <ul class="defect-list">
-              <li>
-                <span class="defect-title">Bug #05: Critical Checkout/Refund Flow Crash</span>
-                <span class="status-resolved">RESOLVED</span>
-              </li>
-              <li>
-                <span class="defect-title">Bug #04: High Responsive Mobile Menu Overlap</span>
-                <span class="status-resolved">RESOLVED</span>
-              </li>
-              <li>
-                <span class="defect-title">Bug #03: Medium Missing Form Error Validation</span>
-                <span class="status-resolved">RESOLVED</span>
-              </li>
-            </ul>
-
-            <a href="https://github.com/AAbdquadri01/ecommerce-qa-playwright" class="card-link">View Full Bug Report &
-              Triage Log →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- 03 // CONTACT & NEXT STEPS -->
-    <section id="contact" class="section">
-      <div class="container">
-        <p class="section-eyebrow">03 // CONTACT &amp; NEXT STEPS</p>
-        <h2 class="section-title">Get in Touch &amp; Upcoming Modules</h2>
-        <p class="section-sub">
-          Open to QA engineering, quality control, and frontend roles—plus room for upcoming interactive tools.
-        </p>
-
-        <div class="grid-2">
-          <!-- Left Card: Direct & Inquiry -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">DIRECT &amp; INQUIRY</span>
-              <span class="badge badge-green">AVAILABLE FOR ROLES</span>
-            </div>
-            <h3 class="card-title">Fuel the Next Test Suite &amp; Build → Contact &amp; Inquiry</h3>
-            <p class="card-desc">
-              Available for QA engineering, quality control, and frontend roles or project work.
-            </p>
-            <div class="card-actions-row">
-              <button type="button" class="btn btn-primary btn-sm" id="openInquiryBtn">Send a Message</button>
-              <a href="mailto:hello@uzamo.dev" class="card-link">hello@uzamo.dev</a>
-            </div>
-            <p class="card-meta">Channels: Email · LinkedIn · GitHub</p>
-          </article>
-
-          <!-- Right Card: Interactive QA Sandbox / Future Feature -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">PLANNED INTEGRATION</span>
-              <span class="badge badge-blue">WORKSHOP MODULE // COMING SOON</span>
-            </div>
-            <h3 class="card-title">Interactive QA Sandbox / Future Feature</h3>
-            <p class="card-desc">
-              Dedicated slot reserved for upcoming live test-runner integrations or client collaboration tools.
-            </p>
-            <div class="sandbox-preview">
-              <span class="sandbox-dot" aria-hidden="true"></span>
-              <span>Planned Module: Live Test-Runner &amp; Zephyr/Playwright Preview</span>
-            </div>
-            <button type="button" class="card-link card-link-btn" id="previewSandboxBtn">
-              Preview Upcoming Sandbox →
-            </button>
-          </article>
-        </div>
-
-        <!-- Expandable Desktop Inquiry Drawer / Panel -->
-        <div class="inquiry-drawer" id="inquiryDrawer" hidden>
-          <div class="inquiry-header">
-            <div>
-              <p class="card-kicker">DIRECT MESSAGE // PROJECT &amp; ROLE INQUIRY</p>
-              <h3 class="card-title">Send a Quick Message</h3>
-            </div>
-            <button type="button" class="modal-close" id="closeInquiryBtn" aria-label="Close inquiry form">✕</button>
           </div>
 
-         <form action="https://formspree.io/f/mzegayrg" method="POST" class="contact-form">
-  <label for="topic">Topic / Role Type</label>
-  <select id="topic" name="topic">
-    <option value="Website Upgrade + QA Audit">Website Upgrade + QA Audit</option>
-    <option value="QA Engineering Role">QA Engineering Role</option>
-    <option value="Frontend Role">Frontend Role</option>
-  </select>
+          <div class="project-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-modal-type="live" data-project="audit">View
+              Summary</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-modal-type="code" data-project="audit">View Test
+              Log</button>
+          </div>
+        </article>
 
-  <label for="email">Your Email</label>
-  <input id="email" type="email" name="email" required placeholder="you@company.com">
+        <!-- Proof Card 2 -->
+        <article class="project-card glass glass-hover">
+          <button type="button" class="proof-thumb" data-zoom-src="./images/Jir-test-cases (2).PNG"
+            data-zoom-title="2. Requirements Traceability Report (Zephyr)"
+            aria-label="Zoom requirements traceability report screenshot">
+            <img src="./images/Jir-test-cases (2).PNG" alt="Jira and Zephyr requirements traceability report" />
+            <span>Click to zoom proof</span>
+          </button>
 
-  <label for="message">Message</label>
-  <textarea id="message" name="message" required></textarea>
-
-  <button type="submit" class="btn btn-primary">Send Message</button>
-</form>
-
+          <div class="project-info">
+            <h3>2. Requirements Traceability Matrix</h3>
+            <div class="status-badge">✓ Requirement-to-Case Coverage Linked</div>
+            <div class="tag-row">
+              <span>Traceability</span>
+              <span>Zephyr</span>
+              <span>Regression</span>
             </div>
+          </div>
 
-            <label class="form-field">
-              <span>Topic / Role Type</span>
-              <select name="topic">
-                <option value="QA / Playwright Role">QA / Playwright Engineering Role</option>
-                <option value="Frontend Web Build">Frontend Web Design &amp; Build</option>
-                <option value="Site Upgrade & QA">Website Upgrade + QA Audit</option>
-                <option value="Collaboration">General Collaboration</option>
-              </select>
-            </label>
+          <div class="project-actions">
+            <a href="https://github.com/AAbdquadri01/ecommerce-qa-playwright" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary btn-sm">QA Repo</a>
+            <button type="button" class="btn btn-ghost btn-sm" data-modal-type="code" data-project="traceability">View
+              Matrix Log</button>
+          </div>
+        </article>
 
-            <label class="form-field">
-              <span>Message</span>
-              <textarea name="message" rows="4" placeholder="Share role details, project scope, or timeline..."
-                required></textarea>
-            </label>
+        <!-- Proof Card 3 -->
+        <article class="project-card glass glass-hover">
+          <button type="button" class="proof-thumb" data-zoom-src="./images/Playwright Tests.PNG"
+            data-zoom-title="3. Playwright E2E Automation & CI/CD Report"
+            aria-label="Zoom Playwright HTML test report screenshot">
+            <img src="./images/Playwright Tests.PNG"
+              alt="Playwright HTML test execution report showing passed checks" />
+            <span>Click to zoom proof</span>
+          </button>
 
-            <div class="inquiry-actions">
-              <button type="submit" class="btn btn-primary btn-sm">Prepare Message</button>
-              <span class="form-status" id="inquiryStatus" role="status" aria-live="polite"></span>
+          <div class="project-info">
+            <h3>3. E-Commerce Playwright &amp; GitHub Actions Gate</h3>
+            <div class="status-badge">✓ CI Workflows: 13/13 Passing Runs</div>
+            <div class="tag-row">
+              <span>JavaScript</span>
+              <span>Playwright</span>
+              <span>GitHub Actions</span>
             </div>
-          </form>
+          </div>
+
+          <div class="project-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-modal-type="live" data-project="ecommerce">View
+              Live</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-modal-type="code" data-project="ecommerce">View Test
+              Code</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="testimonials-grid">
+        <div class="glass testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Uzamoth spotted two broken mobile buttons we had missed for months and delivered the fix with passing
+            Playwright tests in under 48 hours."</p>
+          <span>— David O., Founder @ Local Retail Brand</span>
+        </div>
+
+        <div class="glass testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Clean code, sharp eye for responsive edge cases, and zero guesswork. Our checkout flow now runs smoothly
+            across phones and desktops."</p>
+          <span>— Sarah K., Product Lead</span>
         </div>
       </div>
     </section>
 
-    <!-- 04 // SUPPORT & COLLABORATION -->
-    <section id="support" class="section">
-      <div class="container">
-        <p class="section-eyebrow">04 // SUPPORT &amp; COLLABORATION</p>
-        <h2 class="section-title">Support My Work &amp; Future Modules</h2>
-        <p class="section-sub">
-          Support ongoing open-source QA testing, test suites, and exploratory frontend projects.
-        </p>
+    <!-- 5. RETAINER & PROJECT ENGAGEMENTS BANNER (#support) -->
+    <section id="support" class="section-sm support-section">
+      <div class="glass audit-glow support-widget">
+        <div class="support-left">
+          <div class="hero-pill support-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="support.pill">AVAILABLE FOR WORK &amp; AUDITS</span>
+          </div>
+          <h2 class="audit-title" data-i18n="support.title">Available for Retainer &amp; Project Engagements</h2>
+          <p class="audit-desc" data-i18n="support.desc">
+            Working with clients across US and global time zones. Let’s scope your frontend architecture,
+            quality gates, or Playwright automation systems.
+          </p>
 
-        <div class="grid-2">
-          <!-- Left Card: Supporter Tier -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">BUY ME A COFFEE</span>
-              <span class="badge badge-green">SUPPORTER TIER</span>
-            </div>
-            <h3 class="card-title">Fuel the Next Test Suite &amp; Build</h3>
-            <p class="card-desc">
-              Enjoyed the QA matrix, design specs, or Playwright suite? Support ongoing testing &amp; builds.
-            </p>
-            <div class="card-actions-row">
-              <button type="button" class="btn btn-primary btn-sm" id="supportCoffeeBtn">Buy Me a Coffee</button>
-              <a href="#contact" class="card-link">Leave a Quick Note →</a>
-            </div>
-            <p class="card-meta">Supports: OPay · BTC Wallet</p>
-          </article>
+          <div class="tier-label">Typical engagement type</div>
+          <div class="tier-row" role="group" aria-label="Engagement type options">
+            <button type="button" class="tier-btn active" data-amount="QA Audit">🧪 QA Audit</button>
+            <button type="button" class="tier-btn" data-amount="Playwright Suite">⚡ Playwright</button>
+            <button type="button" class="tier-btn" data-amount="React UI">🎨 React UI</button>
+            <button type="button" class="tier-btn" data-amount="Retainer">🤝 Retainer</button>
+          </div>
+          <p class="tier-note">Selected focus: <strong id="selected-amount-text">QA Audit</strong> — custom quote &amp;
+            invoice sent privately.</p>
+        </div>
 
-          <!-- Right Card: Mentors & Open-Source Contributors -->
-          <article class="card">
-            <div class="card-top">
-              <span class="card-kicker">COMMUNITY COLLABORATION</span>
-              <span class="badge badge-blue">MENTORS &amp; CREDITS</span>
-            </div>
-            <h3 class="card-title">Mentors &amp; Open-Source Contributors</h3>
-            <p class="card-desc">
-              A sincere thank-you to the mentors, teachers, and peers who guided my path into tech. Respect to those who
-              paved the way.
+        <div class="support-right">
+          <div class="method-tabs" role="tablist" aria-label="Engagement options">
+            <button type="button" class="tab-btn active" data-tab="tipjar" role="tab" aria-selected="true">Private
+              Invoice</button>
+            <button type="button" class="tab-btn" data-tab="grey" role="tab" aria-selected="false">Process</button>
+            <button type="button" class="tab-btn" data-tab="crypto" role="tab"
+              aria-selected="false">Availability</button>
+          </div>
+
+          <div id="panel-tipjar" class="tab-panel">
+            <p class="panel-desc">
+              Best for international client projects, QA audits, or ongoing retainers. Use the button below
+              to send your scope and receive a private payment link or invoice.
             </p>
-            <a href="#work" class="card-link">View Contributor Notes →</a>
-          </article>
+            <a id="tipjar-cta" href="#contact" class="btn btn-emerald btn-full">
+              Request Private Invoice (<span id="cta-amount">QA Audit</span>) ↗
+            </a>
+            <p class="panel-hint">Billing: <code>Payoneer / USD bank details shared securely on invoice</code></p>
+          </div>
+
+          <div id="panel-grey" class="tab-panel hidden">
+            <p class="panel-desc">Simple, transparent workflow from first message to verified delivery.</p>
+            <div class="detail-list">
+              <div class="detail-item">
+                <span>1. Discovery</span>
+                <div class="detail-copy"><code>Share your app URL, goals, or bug backlog</code></div>
+              </div>
+              <div class="detail-item">
+                <span>2. Scope &amp; Quote</span>
+                <div class="detail-copy"><code>Clear timeline, deliverables &amp; private invoice</code></div>
+              </div>
+              <div class="detail-item">
+                <span>3. Delivery</span>
+                <div class="detail-copy"><code>Clean code, Playwright suite &amp; test report</code></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-crypto" class="tab-panel hidden">
+            <p class="panel-desc">
+              Currently open to remote contract work, part-time QA retainers, and frontend builds across global time
+              zones.
+            </p>
+            <div class="detail-list">
+              <div class="detail-item">
+                <span>Time Zone</span>
+                <div class="detail-copy"><code>WAT (UTC+1) — overlaps EU &amp; US East</code></div>
+              </div>
+              <div class="detail-item">
+                <span>Response Time</span>
+                <div class="detail-copy"><code>Usually within 24 hours</code></div>
+              </div>
+            </div>
+            <p class="panel-hint">Ready to start? Click the <strong>Private Invoice</strong> tab and drop a message.</p>
+          </div>
         </div>
       </div>
     </section>
-  </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand-col">
-        <a href="#top" class="brand">
-          <span class="brand-text">UZAMO<span class="accent-blue">.DEV</span></span>
-        </a>
-        <p class="footer-note">Built to ship. Tested before launch. · © <span id="footerYear">2026</span> Uzamoth
-          Abdquadri</p>
+    <!-- 6. CONTACT FORM (#contact) -->
+    <section id="contact" class="section">
+      <div class="glass contact-box">
+        <div class="contact-head">
+          <h2 data-i18n="contact.title">Let's Build Something Unbreakable</h2>
+          <p data-i18n="contact.desc">Ready to collaborate, discuss remote roles, or ask about QA automation? Drop a
+            line.</p>
+        </div>
+
+        <form id="contact-form" action="https://formspree.io/f/mzegayrg" method="POST" novalidate class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="full-name" data-i18n="contact.name_label">Full Name</label>
+              <input id="full-name" name="name" type="text" required placeholder="Jane Doe"
+                data-i18n-placeholder="contact.name_placeholder" />
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="contact.email_label">Email Address</label>
+              <input id="email" name="email" type="email" required placeholder="jane@company.com"
+                data-i18n-placeholder="contact.email_placeholder" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message" data-i18n="contact.msg_label">Project Details</label>
+            <textarea id="message" name="message" rows="4" required
+              placeholder="Tell me about your team, role, or QA automation goals..."
+              data-i18n-placeholder="contact.msg_placeholder"></textarea>
+          </div>
+
+          <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" />
+
+          <div class="form-footer">
+            <span id="form-error" class="form-error"></span>
+            <button type="submit" class="btn btn-emerald" data-i18n="contact.submit">Send Message</button>
+          </div>
+        </form>
       </div>
+    </section>
 
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p>© 2026 UZAMOTH. Built to ship. Tested to hold.</p>
       <div class="footer-links">
         <a href="https://github.com/AAbdquadri01" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/uzamoth-abdquadri-a2a87a265/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="Uzamothabdquadri@gmail.com">Email</a>
-        <a href="#support">Support</a>
+        <a href="https://www.linkedin.com/in/uzamoth-abdquadri-a2a87a265/" target="_blank"
+          rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:Uzamothabdquadri@gmail.com">Email</a>
       </div>
+    </footer>
+  </div>
+
+  <!-- MODALS -->
+  <div id="info-modal" class="modal-backdrop hidden">
+    <div class="glass modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="modal-title">Modal Title</h3>
+          <p id="modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <button id="close-info-modal" type="button" class="icon-close" aria-label="Close modal">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
     </div>
-  </footer>
+  </div>
 
+  <div id="zoom-modal" class="modal-backdrop hidden">
+    <div class="glass modal-card modal-wide">
+      <div class="modal-header">
+        <h3 id="zoom-title">QA Proof Preview</h3>
+        <button id="close-zoom-modal" type="button" class="btn btn-ghost btn-sm">Close</button>
+      </div>
+      <img id="zoom-img" src="" alt="" class="zoom-image" />
+    </div>
+  </div>
 
-  <script src="script.js"></script>
+  <div id="add-project-modal" class="modal-backdrop hidden">
+    <div class="glass modal-card">
+      <div class="modal-header">
+        <h3>Add New Project (Demo)</h3>
+        <button id="close-add-modal" type="button" class="icon-close" aria-label="Close modal">✕</button>
+      </div>
+      <p class="modal-note">See how easy it is to add a new project card straight to the top of
+        <code>#projects-grid</code>.
+      </p>
+      <form id="add-project-form" class="contact-form">
+        <div class="form-group">
+          <label for="new-proj-title">Project Title</label>
+          <input id="new-proj-title" type="text" required placeholder="e.g. Clinic Booking Flow &amp; QA Audit" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="new-proj-tests">Playwright Badge</label>
+            <input id="new-proj-tests" type="text" required value="18/18 Tests Passed" />
+          </div>
+          <div class="form-group">
+            <label for="new-proj-tags">Tags (comma separated)</label>
+            <input id="new-proj-tags" type="text" required value="HTML5, CSS3, Playwright" />
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="cancel-add-modal" class="btn btn-ghost btn-sm">Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Insert Card</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="glass toast hidden">Copied to clipboard!</div>
+
+  <script src="./i18n.js"></script>
+  <script src="./script.js"></script>
 </body>
 
 </html>
+```[cite: 5]
