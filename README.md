@@ -3,7 +3,7 @@
 Responsive, high-contrast personal portfolio showcasing Frontend Web Development (HTML5, CSS3, JavaScript) and Quality Assurance Engineering (Playwright E2E automation, Jira/Zephyr traceability, Postman API testing, and GitHub Actions CI/CD).
 
 ## Live Links
-- **Live Portfolio:** https://aabdquadri01.github.io/<your-repo-name>/
+- **Live Portfolio:** https://aabdquadri01.github.io/<your-repo-name>/ https://aabdquadri01.github.io/uzamo-dev-portfolio/
 - **E-Commerce Playwright QA Suite:** https://github.com/AAbdquadri01/ecommerce-qa-playwright
 - **DummyJSON API Testing Suite:** https://github.com/AAbdquadri01/qa-dummyjson-api-tests
 
